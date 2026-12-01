@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://4skgp2au1sqj"
-path="res://.godot/imported/veh_rail_flatcar_Image_0.jpg-0e29b961725f67cca537d942187167c7.ctex"
+path.s3tc="res://.godot/imported/veh_rail_flatcar_Image_0.jpg-0e29b961725f67cca537d942187167c7.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "71ab2229d94d8775e05c267dfd2840b8"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/props/veh_rail_flatcar_Image_0.jpg"
-dest_files=["res://.godot/imported/veh_rail_flatcar_Image_0.jpg-0e29b961725f67cca537d942187167c7.ctex"]
+dest_files=["res://.godot/imported/veh_rail_flatcar_Image_0.jpg-0e29b961725f67cca537d942187167c7.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

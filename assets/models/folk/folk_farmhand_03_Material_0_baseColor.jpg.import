@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d3doi3rrkw8rj"
-path="res://.godot/imported/folk_farmhand_03_Material_0_baseColor.jpg-8abbee1c150ff103705392603935b0cd.ctex"
+path.s3tc="res://.godot/imported/folk_farmhand_03_Material_0_baseColor.jpg-8abbee1c150ff103705392603935b0cd.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "449359ad3667997b4293cc3356dbc244"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/folk/folk_farmhand_03_Material_0_baseColor.jpg"
-dest_files=["res://.godot/imported/folk_farmhand_03_Material_0_baseColor.jpg-8abbee1c150ff103705392603935b0cd.ctex"]
+dest_files=["res://.godot/imported/folk_farmhand_03_Material_0_baseColor.jpg-8abbee1c150ff103705392603935b0cd.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

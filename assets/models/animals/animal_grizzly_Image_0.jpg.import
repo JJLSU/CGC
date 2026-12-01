@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bcc57hu3wea7r"
-path="res://.godot/imported/animal_grizzly_Image_0.jpg-5bb37390a9811fb69b381831bde0ae0f.ctex"
+path.s3tc="res://.godot/imported/animal_grizzly_Image_0.jpg-5bb37390a9811fb69b381831bde0ae0f.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "b8f2729b06b06639ee9b84ec5c071ec6"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/animals/animal_grizzly_Image_0.jpg"
-dest_files=["res://.godot/imported/animal_grizzly_Image_0.jpg-5bb37390a9811fb69b381831bde0ae0f.ctex"]
+dest_files=["res://.godot/imported/animal_grizzly_Image_0.jpg-5bb37390a9811fb69b381831bde0ae0f.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

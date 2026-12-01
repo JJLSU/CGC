@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dy6rwv1kloltm"
-path="res://.godot/imported/bldg_barber_restored_Image_0.jpg-be5bc7a67684b1d6aaf890e11d6982d4.ctex"
+path.s3tc="res://.godot/imported/bldg_barber_restored_Image_0.jpg-be5bc7a67684b1d6aaf890e11d6982d4.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "e9dd96aa6e198986290e17c5b9a5f49c"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/props/bldg_barber_restored_Image_0.jpg"
-dest_files=["res://.godot/imported/bldg_barber_restored_Image_0.jpg-be5bc7a67684b1d6aaf890e11d6982d4.ctex"]
+dest_files=["res://.godot/imported/bldg_barber_restored_Image_0.jpg-be5bc7a67684b1d6aaf890e11d6982d4.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

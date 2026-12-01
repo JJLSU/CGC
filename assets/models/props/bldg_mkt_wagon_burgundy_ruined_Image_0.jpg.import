@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bfre6352rc45g"
-path="res://.godot/imported/bldg_mkt_wagon_burgundy_ruined_Image_0.jpg-d70c185379bc3b7183a57b2c8cd0a8a2.ctex"
+path.s3tc="res://.godot/imported/bldg_mkt_wagon_burgundy_ruined_Image_0.jpg-d70c185379bc3b7183a57b2c8cd0a8a2.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "034c1701513f1fa5ca1e1ed08061c2fa"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/props/bldg_mkt_wagon_burgundy_ruined_Image_0.jpg"
-dest_files=["res://.godot/imported/bldg_mkt_wagon_burgundy_ruined_Image_0.jpg-d70c185379bc3b7183a57b2c8cd0a8a2.ctex"]
+dest_files=["res://.godot/imported/bldg_mkt_wagon_burgundy_ruined_Image_0.jpg-d70c185379bc3b7183a57b2c8cd0a8a2.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

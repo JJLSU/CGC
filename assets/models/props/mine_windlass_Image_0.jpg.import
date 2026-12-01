@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://lwkjqcvcetve"
-path="res://.godot/imported/mine_windlass_Image_0.jpg-eea1aa6eb9c5d09fd65970d06c8e2a6f.ctex"
+path.s3tc="res://.godot/imported/mine_windlass_Image_0.jpg-eea1aa6eb9c5d09fd65970d06c8e2a6f.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "c8aba64ed3a557983583cc6bacc0315c"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/props/mine_windlass_Image_0.jpg"
-dest_files=["res://.godot/imported/mine_windlass_Image_0.jpg-eea1aa6eb9c5d09fd65970d06c8e2a6f.ctex"]
+dest_files=["res://.godot/imported/mine_windlass_Image_0.jpg-eea1aa6eb9c5d09fd65970d06c8e2a6f.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

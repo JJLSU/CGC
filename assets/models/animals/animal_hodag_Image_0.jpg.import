@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://pdlxjc4lh4qg"
-path="res://.godot/imported/animal_hodag_Image_0.jpg-22c081b0b85e8c8cc085504c4bd0174a.ctex"
+path.s3tc="res://.godot/imported/animal_hodag_Image_0.jpg-22c081b0b85e8c8cc085504c4bd0174a.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "a43af0bf1a50dfb7fe02ba62d29b0fd3"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/animals/animal_hodag_Image_0.jpg"
-dest_files=["res://.godot/imported/animal_hodag_Image_0.jpg-22c081b0b85e8c8cc085504c4bd0174a.ctex"]
+dest_files=["res://.godot/imported/animal_hodag_Image_0.jpg-22c081b0b85e8c8cc085504c4bd0174a.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c3bkiddov75v"
-path="res://.godot/imported/mine_tunnel_t_Image_0.jpg-d9a23fb0c9970ef8b402e5d637ee845d.ctex"
+path.s3tc="res://.godot/imported/mine_tunnel_t_Image_0.jpg-d9a23fb0c9970ef8b402e5d637ee845d.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "d454dc9eb035da92657c0828211b0429"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/props/mine_tunnel_t_Image_0.jpg"
-dest_files=["res://.godot/imported/mine_tunnel_t_Image_0.jpg-d9a23fb0c9970ef8b402e5d637ee845d.ctex"]
+dest_files=["res://.godot/imported/mine_tunnel_t_Image_0.jpg-d9a23fb0c9970ef8b402e5d637ee845d.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

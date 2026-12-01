@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://lthu7u7w6smc"
-path="res://.godot/imported/prop_brick_kiln_Image_0.jpg-2b1c36509f58426832754bc46d8902a8.ctex"
+path.s3tc="res://.godot/imported/prop_brick_kiln_Image_0.jpg-2b1c36509f58426832754bc46d8902a8.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "253fa68481e6a876d69bc646b78447cf"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/props/prop_brick_kiln_Image_0.jpg"
-dest_files=["res://.godot/imported/prop_brick_kiln_Image_0.jpg-2b1c36509f58426832754bc46d8902a8.ctex"]
+dest_files=["res://.godot/imported/prop_brick_kiln_Image_0.jpg-2b1c36509f58426832754bc46d8902a8.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

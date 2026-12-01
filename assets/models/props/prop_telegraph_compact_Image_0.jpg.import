@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bst2svjt3g8aq"
-path="res://.godot/imported/prop_telegraph_compact_Image_0.jpg-afd5e16be69ac54cea2d35dcac27bea8.ctex"
+path.s3tc="res://.godot/imported/prop_telegraph_compact_Image_0.jpg-afd5e16be69ac54cea2d35dcac27bea8.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "6537e7bf8e9b2c4da1109b8b50d0676a"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/props/prop_telegraph_compact_Image_0.jpg"
-dest_files=["res://.godot/imported/prop_telegraph_compact_Image_0.jpg-afd5e16be69ac54cea2d35dcac27bea8.ctex"]
+dest_files=["res://.godot/imported/prop_telegraph_compact_Image_0.jpg-afd5e16be69ac54cea2d35dcac27bea8.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

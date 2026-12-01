@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d3kjvdx56rl0q"
-path="res://.godot/imported/cgc_man_ragged_Material_0_baseColor.jpg-b92bf2696523ccfe045ada6d5cff8039.ctex"
+path.s3tc="res://.godot/imported/cgc_man_ragged_Material_0_baseColor.jpg-b92bf2696523ccfe045ada6d5cff8039.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "bad622418e92d753b42f4dbad4b9b34d"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/folk/cgc_man_ragged_Material_0_baseColor.jpg"
-dest_files=["res://.godot/imported/cgc_man_ragged_Material_0_baseColor.jpg-b92bf2696523ccfe045ada6d5cff8039.ctex"]
+dest_files=["res://.godot/imported/cgc_man_ragged_Material_0_baseColor.jpg-b92bf2696523ccfe045ada6d5cff8039.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

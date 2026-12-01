@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://j1qppc28m5px"
-path="res://.godot/imported/bldg_blacksmith_restored_Image_0.jpg-c5dd1a6064a19467590a3ab83763c28e.ctex"
+path.s3tc="res://.godot/imported/bldg_blacksmith_restored_Image_0.jpg-c5dd1a6064a19467590a3ab83763c28e.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "b73c694c86c6bb68555aef4e4a6204c8"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/props/bldg_blacksmith_restored_Image_0.jpg"
-dest_files=["res://.godot/imported/bldg_blacksmith_restored_Image_0.jpg-c5dd1a6064a19467590a3ab83763c28e.ctex"]
+dest_files=["res://.godot/imported/bldg_blacksmith_restored_Image_0.jpg-c5dd1a6064a19467590a3ab83763c28e.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

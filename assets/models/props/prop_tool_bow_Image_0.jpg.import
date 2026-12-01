@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cg4aklrpvfxwq"
-path="res://.godot/imported/prop_tool_bow_Image_0.jpg-cc55ecae6f7f05d63b8fbff347519390.ctex"
+path.s3tc="res://.godot/imported/prop_tool_bow_Image_0.jpg-cc55ecae6f7f05d63b8fbff347519390.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "140b5496b9ea35c95af17b4c214f045c"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/props/prop_tool_bow_Image_0.jpg"
-dest_files=["res://.godot/imported/prop_tool_bow_Image_0.jpg-cc55ecae6f7f05d63b8fbff347519390.ctex"]
+dest_files=["res://.godot/imported/prop_tool_bow_Image_0.jpg-cc55ecae6f7f05d63b8fbff347519390.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

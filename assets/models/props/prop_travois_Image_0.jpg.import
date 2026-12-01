@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bh1kh7mux2ofm"
-path="res://.godot/imported/prop_travois_Image_0.jpg-61d6da0b11654d4acaccb23205a971a9.ctex"
+path.s3tc="res://.godot/imported/prop_travois_Image_0.jpg-61d6da0b11654d4acaccb23205a971a9.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "c73cf46f3afbdb04c480528d8aa13472"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/props/prop_travois_Image_0.jpg"
-dest_files=["res://.godot/imported/prop_travois_Image_0.jpg-61d6da0b11654d4acaccb23205a971a9.ctex"]
+dest_files=["res://.godot/imported/prop_travois_Image_0.jpg-61d6da0b11654d4acaccb23205a971a9.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c8mu7hwufe87m"
-path="res://.godot/imported/saloon_4_Material_0_baseColor.jpg-775ef75019958ef3f34225ca3b70de69.ctex"
+path.s3tc="res://.godot/imported/saloon_4_Material_0_baseColor.jpg-775ef75019958ef3f34225ca3b70de69.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "e6f1ad0714cab98e7398a789eb4f59c0"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/folk/saloon_4_Material_0_baseColor.jpg"
-dest_files=["res://.godot/imported/saloon_4_Material_0_baseColor.jpg-775ef75019958ef3f34225ca3b70de69.ctex"]
+dest_files=["res://.godot/imported/saloon_4_Material_0_baseColor.jpg-775ef75019958ef3f34225ca3b70de69.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

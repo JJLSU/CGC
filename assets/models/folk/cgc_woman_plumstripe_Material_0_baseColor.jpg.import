@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://trn4l5h2j5kw"
-path="res://.godot/imported/cgc_woman_plumstripe_Material_0_baseColor.jpg-7d7f224017734df657eae3fdcfb4c1bc.ctex"
+path.s3tc="res://.godot/imported/cgc_woman_plumstripe_Material_0_baseColor.jpg-7d7f224017734df657eae3fdcfb4c1bc.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "7e07e596a5ced1f9979c73d673785628"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/folk/cgc_woman_plumstripe_Material_0_baseColor.jpg"
-dest_files=["res://.godot/imported/cgc_woman_plumstripe_Material_0_baseColor.jpg-7d7f224017734df657eae3fdcfb4c1bc.ctex"]
+dest_files=["res://.godot/imported/cgc_woman_plumstripe_Material_0_baseColor.jpg-7d7f224017734df657eae3fdcfb4c1bc.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

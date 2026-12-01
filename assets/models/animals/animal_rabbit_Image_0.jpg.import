@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c3jfyb33fixfg"
-path="res://.godot/imported/animal_rabbit_Image_0.jpg-f59250dab3e2b666e3943c9b91ff0e50.ctex"
+path.s3tc="res://.godot/imported/animal_rabbit_Image_0.jpg-f59250dab3e2b666e3943c9b91ff0e50.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "48167da4ab440f4605e868eb4efabbbc"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/animals/animal_rabbit_Image_0.jpg"
-dest_files=["res://.godot/imported/animal_rabbit_Image_0.jpg-f59250dab3e2b666e3943c9b91ff0e50.ctex"]
+dest_files=["res://.godot/imported/animal_rabbit_Image_0.jpg-f59250dab3e2b666e3943c9b91ff0e50.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

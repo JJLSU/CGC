@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bue6tecid2sxh"
-path="res://.godot/imported/prop_fence_gate_Image_0.jpg-22014905264f81d973f2a460a45c645f.ctex"
+path.s3tc="res://.godot/imported/prop_fence_gate_Image_0.jpg-22014905264f81d973f2a460a45c645f.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "d1b2684d26ad10f83697884accfb7428"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/props/prop_fence_gate_Image_0.jpg"
-dest_files=["res://.godot/imported/prop_fence_gate_Image_0.jpg-22014905264f81d973f2a460a45c645f.ctex"]
+dest_files=["res://.godot/imported/prop_fence_gate_Image_0.jpg-22014905264f81d973f2a460a45c645f.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bmqckij56s8ah"
-path="res://.godot/imported/mine_toolrack_Image_0.jpg-f3ad835d894d04bd87d491b7149d0170.ctex"
+path.s3tc="res://.godot/imported/mine_toolrack_Image_0.jpg-f3ad835d894d04bd87d491b7149d0170.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "060159598166ee6a5c3632e7b060a95d"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/props/mine_toolrack_Image_0.jpg"
-dest_files=["res://.godot/imported/mine_toolrack_Image_0.jpg-f3ad835d894d04bd87d491b7149d0170.ctex"]
+dest_files=["res://.godot/imported/mine_toolrack_Image_0.jpg-f3ad835d894d04bd87d491b7149d0170.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

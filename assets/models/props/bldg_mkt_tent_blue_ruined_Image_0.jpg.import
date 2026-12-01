@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b82hqi68sdlxj"
-path="res://.godot/imported/bldg_mkt_tent_blue_ruined_Image_0.jpg-b121e4acf6f4fa15b1cd836c5f12e5be.ctex"
+path.s3tc="res://.godot/imported/bldg_mkt_tent_blue_ruined_Image_0.jpg-b121e4acf6f4fa15b1cd836c5f12e5be.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "920f54d560bd1bff3505a2fb81e6f6ef"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/props/bldg_mkt_tent_blue_ruined_Image_0.jpg"
-dest_files=["res://.godot/imported/bldg_mkt_tent_blue_ruined_Image_0.jpg-b121e4acf6f4fa15b1cd836c5f12e5be.ctex"]
+dest_files=["res://.godot/imported/bldg_mkt_tent_blue_ruined_Image_0.jpg-b121e4acf6f4fa15b1cd836c5f12e5be.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

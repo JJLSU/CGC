@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bleoec73ow2gr"
-path="res://.godot/imported/folk_jim_Material_0_baseColor.jpg-7d22ae57e05f701ab0e681394d74391e.ctex"
+path.s3tc="res://.godot/imported/folk_jim_Material_0_baseColor.jpg-7d22ae57e05f701ab0e681394d74391e.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "311e80963698253d7330d43a08045588"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/folk/folk_jim_Material_0_baseColor.jpg"
-dest_files=["res://.godot/imported/folk_jim_Material_0_baseColor.jpg-7d22ae57e05f701ab0e681394d74391e.ctex"]
+dest_files=["res://.godot/imported/folk_jim_Material_0_baseColor.jpg-7d22ae57e05f701ab0e681394d74391e.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

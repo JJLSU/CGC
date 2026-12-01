@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ca2jrm8aqti86"
-path="res://.godot/imported/rock_boulders_Image_0.jpg-c0fbbae843af70f4663dcdae06792b1c.ctex"
+path.s3tc="res://.godot/imported/rock_boulders_Image_0.jpg-c0fbbae843af70f4663dcdae06792b1c.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "a5655d2600aa9cf641c7053f131e21ba"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/props/rock_boulders_Image_0.jpg"
-dest_files=["res://.godot/imported/rock_boulders_Image_0.jpg-c0fbbae843af70f4663dcdae06792b1c.ctex"]
+dest_files=["res://.godot/imported/rock_boulders_Image_0.jpg-c0fbbae843af70f4663dcdae06792b1c.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

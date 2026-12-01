@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bv5jx1n7iespf"
-path="res://.godot/imported/prop_bushel_basket_Image_0.jpg-d297d8bb04b5a1a262639cf3c8330e65.ctex"
+path.s3tc="res://.godot/imported/prop_bushel_basket_Image_0.jpg-d297d8bb04b5a1a262639cf3c8330e65.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "1a97ef0a6ae4fd61bf15a932ef2937a0"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/props/prop_bushel_basket_Image_0.jpg"
-dest_files=["res://.godot/imported/prop_bushel_basket_Image_0.jpg-d297d8bb04b5a1a262639cf3c8330e65.ctex"]
+dest_files=["res://.godot/imported/prop_bushel_basket_Image_0.jpg-d297d8bb04b5a1a262639cf3c8330e65.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

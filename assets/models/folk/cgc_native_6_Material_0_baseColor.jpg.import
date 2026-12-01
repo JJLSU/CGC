@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d3uss46kmjtbb"
-path="res://.godot/imported/cgc_native_6_Material_0_baseColor.jpg-04d32508e435388c13ffcc3fae9e4617.ctex"
+path.s3tc="res://.godot/imported/cgc_native_6_Material_0_baseColor.jpg-04d32508e435388c13ffcc3fae9e4617.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "22cbac877dcebb0f863efc4817b7fa10"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/folk/cgc_native_6_Material_0_baseColor.jpg"
-dest_files=["res://.godot/imported/cgc_native_6_Material_0_baseColor.jpg-04d32508e435388c13ffcc3fae9e4617.ctex"]
+dest_files=["res://.godot/imported/cgc_native_6_Material_0_baseColor.jpg-04d32508e435388c13ffcc3fae9e4617.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

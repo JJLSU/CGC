@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cf2ugyfy2yifl"
-path="res://.godot/imported/veh_rail_gondola_Image_0.jpg-d94c4c3e708cdc35fb411795d69df573.ctex"
+path.s3tc="res://.godot/imported/veh_rail_gondola_Image_0.jpg-d94c4c3e708cdc35fb411795d69df573.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "991df51fda47e74f52b306ddc84bcb37"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/props/veh_rail_gondola_Image_0.jpg"
-dest_files=["res://.godot/imported/veh_rail_gondola_Image_0.jpg-d94c4c3e708cdc35fb411795d69df573.ctex"]
+dest_files=["res://.godot/imported/veh_rail_gondola_Image_0.jpg-d94c4c3e708cdc35fb411795d69df573.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

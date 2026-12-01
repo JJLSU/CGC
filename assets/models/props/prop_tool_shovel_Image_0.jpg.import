@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://drxos85dej7sb"
-path="res://.godot/imported/prop_tool_shovel_Image_0.jpg-07a52c1962de9a7f9c3d0e6676642cc6.ctex"
+path.s3tc="res://.godot/imported/prop_tool_shovel_Image_0.jpg-07a52c1962de9a7f9c3d0e6676642cc6.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "3816fc8e0018f7470bd78e48a76bbcf3"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/props/prop_tool_shovel_Image_0.jpg"
-dest_files=["res://.godot/imported/prop_tool_shovel_Image_0.jpg-07a52c1962de9a7f9c3d0e6676642cc6.ctex"]
+dest_files=["res://.godot/imported/prop_tool_shovel_Image_0.jpg-07a52c1962de9a7f9c3d0e6676642cc6.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

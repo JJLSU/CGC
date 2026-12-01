@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dal5285mg8p3t"
-path="res://.godot/imported/plant_cottonwood_Image_0.jpg-ba0715463438d7eb7ee24bb68a1d58be.ctex"
+path.s3tc="res://.godot/imported/plant_cottonwood_Image_0.jpg-ba0715463438d7eb7ee24bb68a1d58be.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "b4037ae68389d2d8413212a56dbb09a3"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/props/plant_cottonwood_Image_0.jpg"
-dest_files=["res://.godot/imported/plant_cottonwood_Image_0.jpg-ba0715463438d7eb7ee24bb68a1d58be.ctex"]
+dest_files=["res://.godot/imported/plant_cottonwood_Image_0.jpg-ba0715463438d7eb7ee24bb68a1d58be.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

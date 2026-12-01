@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://44ot11a1h0ys"
-path="res://.godot/imported/prop_cotton_bale_Image_0.jpg-635b7520face2652d7a9b9f11449b31e.ctex"
+path.s3tc="res://.godot/imported/prop_cotton_bale_Image_0.jpg-635b7520face2652d7a9b9f11449b31e.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "4f02a1d4e9c2f20b295cc264dbf13891"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/props/prop_cotton_bale_Image_0.jpg"
-dest_files=["res://.godot/imported/prop_cotton_bale_Image_0.jpg-635b7520face2652d7a9b9f11449b31e.ctex"]
+dest_files=["res://.godot/imported/prop_cotton_bale_Image_0.jpg-635b7520face2652d7a9b9f11449b31e.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

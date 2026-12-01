@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b44ieq02jirs"
-path="res://.godot/imported/plant_sage_Image_0.jpg-f34fc5d52fc6a8532f3d4974fc108e5b.ctex"
+path.s3tc="res://.godot/imported/plant_sage_Image_0.jpg-f34fc5d52fc6a8532f3d4974fc108e5b.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "aa9c1c98b0ef343257e1e9bcd2dec2cc"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/props/plant_sage_Image_0.jpg"
-dest_files=["res://.godot/imported/plant_sage_Image_0.jpg-f34fc5d52fc6a8532f3d4974fc108e5b.ctex"]
+dest_files=["res://.godot/imported/plant_sage_Image_0.jpg-f34fc5d52fc6a8532f3d4974fc108e5b.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bcfnpcxe1y7cu"
-path="res://.godot/imported/bldg_leanto_Image_0.jpg-563fff6c71248ce1d4a5d78a1f793f7c.ctex"
+path.s3tc="res://.godot/imported/bldg_leanto_Image_0.jpg-563fff6c71248ce1d4a5d78a1f793f7c.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "92d45a4b40fafd13c8020a9c6ecb20a1"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/props/bldg_leanto_Image_0.jpg"
-dest_files=["res://.godot/imported/bldg_leanto_Image_0.jpg-563fff6c71248ce1d4a5d78a1f793f7c.ctex"]
+dest_files=["res://.godot/imported/bldg_leanto_Image_0.jpg-563fff6c71248ce1d4a5d78a1f793f7c.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

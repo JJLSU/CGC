@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c86lv3l8haa2l"
-path="res://.godot/imported/prop_crate_open_Image_0.jpg-2677b2531aaf5a1f7948bbbd863d3ff6.ctex"
+path.s3tc="res://.godot/imported/prop_crate_open_Image_0.jpg-2677b2531aaf5a1f7948bbbd863d3ff6.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "10374d0f2990086197aa87807d0a4eee"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/props/prop_crate_open_Image_0.jpg"
-dest_files=["res://.godot/imported/prop_crate_open_Image_0.jpg-2677b2531aaf5a1f7948bbbd863d3ff6.ctex"]
+dest_files=["res://.godot/imported/prop_crate_open_Image_0.jpg-2677b2531aaf5a1f7948bbbd863d3ff6.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dopwd357rlcg7"
-path="res://.godot/imported/prop_barrel_Image_0.jpg-366a9597da17174bd79b5b01938257eb.ctex"
+path.s3tc="res://.godot/imported/prop_barrel_Image_0.jpg-366a9597da17174bd79b5b01938257eb.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "f6f0325ce6b3f6344fe466bf430f5198"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/props/prop_barrel_Image_0.jpg"
-dest_files=["res://.godot/imported/prop_barrel_Image_0.jpg-366a9597da17174bd79b5b01938257eb.ctex"]
+dest_files=["res://.godot/imported/prop_barrel_Image_0.jpg-366a9597da17174bd79b5b01938257eb.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

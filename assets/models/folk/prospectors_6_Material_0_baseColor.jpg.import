@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d1xuoupwu7gh6"
-path="res://.godot/imported/prospectors_6_Material_0_baseColor.jpg-d7fa47bfff73c1dfba068252ba2bfb90.ctex"
+path.s3tc="res://.godot/imported/prospectors_6_Material_0_baseColor.jpg-d7fa47bfff73c1dfba068252ba2bfb90.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "f80ccf6c4049e15c2c6471a60fd18bd8"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/folk/prospectors_6_Material_0_baseColor.jpg"
-dest_files=["res://.godot/imported/prospectors_6_Material_0_baseColor.jpg-d7fa47bfff73c1dfba068252ba2bfb90.ctex"]
+dest_files=["res://.godot/imported/prospectors_6_Material_0_baseColor.jpg-d7fa47bfff73c1dfba068252ba2bfb90.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

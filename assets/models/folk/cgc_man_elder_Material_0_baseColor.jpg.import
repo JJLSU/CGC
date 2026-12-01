@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dtfr04vgf3gvs"
-path="res://.godot/imported/cgc_man_elder_Material_0_baseColor.jpg-d42ef64998bd8d0aeabd25a232f75430.ctex"
+path.s3tc="res://.godot/imported/cgc_man_elder_Material_0_baseColor.jpg-d42ef64998bd8d0aeabd25a232f75430.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "d9996f81f519ea33fcb9d69a47de5a55"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/folk/cgc_man_elder_Material_0_baseColor.jpg"
-dest_files=["res://.godot/imported/cgc_man_elder_Material_0_baseColor.jpg-d42ef64998bd8d0aeabd25a232f75430.ctex"]
+dest_files=["res://.godot/imported/cgc_man_elder_Material_0_baseColor.jpg-d42ef64998bd8d0aeabd25a232f75430.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

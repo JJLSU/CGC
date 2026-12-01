@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dokid1d7x2meh"
-path="res://.godot/imported/bldg_church_restored_Image_0.jpg-38a053ed1bfc3a91f3cb7a558bb0ab63.ctex"
+path.s3tc="res://.godot/imported/bldg_church_restored_Image_0.jpg-38a053ed1bfc3a91f3cb7a558bb0ab63.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "eef8489a7ba8a71230368b6d5e4ca107"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/props/bldg_church_restored_Image_0.jpg"
-dest_files=["res://.godot/imported/bldg_church_restored_Image_0.jpg-38a053ed1bfc3a91f3cb7a558bb0ab63.ctex"]
+dest_files=["res://.godot/imported/bldg_church_restored_Image_0.jpg-38a053ed1bfc3a91f3cb7a558bb0ab63.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

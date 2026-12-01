@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://w8hkop1b3mmv"
-path="res://.godot/imported/veh_rail_engine_Image_0.jpg-f541597f933b15da91c40b4d5206cb55.ctex"
+path.s3tc="res://.godot/imported/veh_rail_engine_Image_0.jpg-f541597f933b15da91c40b4d5206cb55.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "6e2cb82caad992450f959a710a86a597"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/props/veh_rail_engine_Image_0.jpg"
-dest_files=["res://.godot/imported/veh_rail_engine_Image_0.jpg-f541597f933b15da91c40b4d5206cb55.ctex"]
+dest_files=["res://.godot/imported/veh_rail_engine_Image_0.jpg-f541597f933b15da91c40b4d5206cb55.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

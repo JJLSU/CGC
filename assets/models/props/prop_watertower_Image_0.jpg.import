@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dqw23nhwm3qp6"
-path="res://.godot/imported/prop_watertower_Image_0.jpg-9c54984a70e5bba9c34df52f186a9113.ctex"
+path.s3tc="res://.godot/imported/prop_watertower_Image_0.jpg-9c54984a70e5bba9c34df52f186a9113.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "15aebea695748a63e8f9112496ea2a83"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/props/prop_watertower_Image_0.jpg"
-dest_files=["res://.godot/imported/prop_watertower_Image_0.jpg-9c54984a70e5bba9c34df52f186a9113.ctex"]
+dest_files=["res://.godot/imported/prop_watertower_Image_0.jpg-9c54984a70e5bba9c34df52f186a9113.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

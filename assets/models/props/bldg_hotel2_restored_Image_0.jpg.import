@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cq3yrc37rsfn1"
-path="res://.godot/imported/bldg_hotel2_restored_Image_0.jpg-2b238aab5ab452728df2e5d391527c78.ctex"
+path.s3tc="res://.godot/imported/bldg_hotel2_restored_Image_0.jpg-2b238aab5ab452728df2e5d391527c78.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "3f3a5f8e7ace3b0f8a569b8b6c67f455"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/props/bldg_hotel2_restored_Image_0.jpg"
-dest_files=["res://.godot/imported/bldg_hotel2_restored_Image_0.jpg-2b238aab5ab452728df2e5d391527c78.ctex"]
+dest_files=["res://.godot/imported/bldg_hotel2_restored_Image_0.jpg-2b238aab5ab452728df2e5d391527c78.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

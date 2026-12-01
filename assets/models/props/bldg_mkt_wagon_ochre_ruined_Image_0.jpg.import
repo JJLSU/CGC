@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cj6l0xhepalh6"
-path="res://.godot/imported/bldg_mkt_wagon_ochre_ruined_Image_0.jpg-ece5508b540c75113fe1f15cca208f8f.ctex"
+path.s3tc="res://.godot/imported/bldg_mkt_wagon_ochre_ruined_Image_0.jpg-ece5508b540c75113fe1f15cca208f8f.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "db6cebeae93a21955cfb40d643fbd0f3"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/props/bldg_mkt_wagon_ochre_ruined_Image_0.jpg"
-dest_files=["res://.godot/imported/bldg_mkt_wagon_ochre_ruined_Image_0.jpg-ece5508b540c75113fe1f15cca208f8f.ctex"]
+dest_files=["res://.godot/imported/bldg_mkt_wagon_ochre_ruined_Image_0.jpg-ece5508b540c75113fe1f15cca208f8f.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

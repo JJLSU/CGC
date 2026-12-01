@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://1cax0ddfxc5o"
-path="res://.godot/imported/cgc_woman_cn_mulberry_Material_0_baseColor.jpg-d2c633b8f66dd7ca0254f4355338c828.ctex"
+path.s3tc="res://.godot/imported/cgc_woman_cn_mulberry_Material_0_baseColor.jpg-d2c633b8f66dd7ca0254f4355338c828.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "0af714f817b83febf02f6f1cd0f4662e"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/folk/cgc_woman_cn_mulberry_Material_0_baseColor.jpg"
-dest_files=["res://.godot/imported/cgc_woman_cn_mulberry_Material_0_baseColor.jpg-d2c633b8f66dd7ca0254f4355338c828.ctex"]
+dest_files=["res://.godot/imported/cgc_woman_cn_mulberry_Material_0_baseColor.jpg-d2c633b8f66dd7ca0254f4355338c828.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cefnln8hssbyq"
-path="res://.godot/imported/veh_conestoga_covered_Image_0.jpg-5d2422d42a41d3abdf1f8535b06083ea.ctex"
+path.s3tc="res://.godot/imported/veh_conestoga_covered_Image_0.jpg-5d2422d42a41d3abdf1f8535b06083ea.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "cfce71a5b3667b12e481f2876c0f82a7"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/props/veh_conestoga_covered_Image_0.jpg"
-dest_files=["res://.godot/imported/veh_conestoga_covered_Image_0.jpg-5d2422d42a41d3abdf1f8535b06083ea.ctex"]
+dest_files=["res://.godot/imported/veh_conestoga_covered_Image_0.jpg-5d2422d42a41d3abdf1f8535b06083ea.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

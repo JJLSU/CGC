@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cq2m4ib0wbh14"
-path="res://.godot/imported/prop_tool_axe_stone_Image_0.jpg-e96dcf06ccd763351112da85d7d1fbfc.ctex"
+path.s3tc="res://.godot/imported/prop_tool_axe_stone_Image_0.jpg-e96dcf06ccd763351112da85d7d1fbfc.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "12d9e5c1f8d60fe754c621f0cdf686e7"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/props/prop_tool_axe_stone_Image_0.jpg"
-dest_files=["res://.godot/imported/prop_tool_axe_stone_Image_0.jpg-e96dcf06ccd763351112da85d7d1fbfc.ctex"]
+dest_files=["res://.godot/imported/prop_tool_axe_stone_Image_0.jpg-e96dcf06ccd763351112da85d7d1fbfc.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cqejrmyugn12t"
-path="res://.godot/imported/plant_pine_Image_0.jpg-af43d72cbcc5f08599a931df9b2590ca.ctex"
+path.s3tc="res://.godot/imported/plant_pine_Image_0.jpg-af43d72cbcc5f08599a931df9b2590ca.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "3f787ddf940c2d9b5ff8efe8e397c066"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/props/plant_pine_Image_0.jpg"
-dest_files=["res://.godot/imported/plant_pine_Image_0.jpg-af43d72cbcc5f08599a931df9b2590ca.ctex"]
+dest_files=["res://.godot/imported/plant_pine_Image_0.jpg-af43d72cbcc5f08599a931df9b2590ca.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bxlbsjmk2rwtr"
-path="res://.godot/imported/plant_shrub_Image_0.jpg-0f4014a0cb731450807ae4013929854c.ctex"
+path.s3tc="res://.godot/imported/plant_shrub_Image_0.jpg-0f4014a0cb731450807ae4013929854c.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "ed35605ed15faa1d17dd2a2682619a98"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/props/plant_shrub_Image_0.jpg"
-dest_files=["res://.godot/imported/plant_shrub_Image_0.jpg-0f4014a0cb731450807ae4013929854c.ctex"]
+dest_files=["res://.godot/imported/plant_shrub_Image_0.jpg-0f4014a0cb731450807ae4013929854c.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://0w4srclnh5ds"
-path="res://.godot/imported/prop_fort_pole_Image_0.jpg-77cb5d3d2e875017ec94f096ec51e7ee.ctex"
+path.s3tc="res://.godot/imported/prop_fort_pole_Image_0.jpg-77cb5d3d2e875017ec94f096ec51e7ee.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "53e3ee4c6cc4f39c45bb3733c37eb24e"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/props/prop_fort_pole_Image_0.jpg"
-dest_files=["res://.godot/imported/prop_fort_pole_Image_0.jpg-77cb5d3d2e875017ec94f096ec51e7ee.ctex"]
+dest_files=["res://.godot/imported/prop_fort_pole_Image_0.jpg-77cb5d3d2e875017ec94f096ec51e7ee.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

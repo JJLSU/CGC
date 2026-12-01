@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dhn43667ys1pd"
-path="res://.godot/imported/furn_bed_Image_0.jpg-a0f1ab7412a7b7e3314895e325c6eda9.ctex"
+path.s3tc="res://.godot/imported/furn_bed_Image_0.jpg-a0f1ab7412a7b7e3314895e325c6eda9.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "eafd84a46472bfd982ca9ac178f9b175"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/props/furn_bed_Image_0.jpg"
-dest_files=["res://.godot/imported/furn_bed_Image_0.jpg-a0f1ab7412a7b7e3314895e325c6eda9.ctex"]
+dest_files=["res://.godot/imported/furn_bed_Image_0.jpg-a0f1ab7412a7b7e3314895e325c6eda9.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://deeo1755y1d0h"
-path="res://.godot/imported/prop_washbasin_Image_0.jpg-562e21f47727e930d02672adff986763.ctex"
+path.s3tc="res://.godot/imported/prop_washbasin_Image_0.jpg-562e21f47727e930d02672adff986763.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "fc82a4c30bcbea99d2d304aa247a2bbc"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/props/prop_washbasin_Image_0.jpg"
-dest_files=["res://.godot/imported/prop_washbasin_Image_0.jpg-562e21f47727e930d02672adff986763.ctex"]
+dest_files=["res://.godot/imported/prop_washbasin_Image_0.jpg-562e21f47727e930d02672adff986763.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

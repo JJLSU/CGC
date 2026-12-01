@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d3jyx7an3n45o"
-path="res://.godot/imported/prop_fort_wall_collapsed_Image_0.jpg-1116cb25f46710c381ca677758f08cb1.ctex"
+path.s3tc="res://.godot/imported/prop_fort_wall_collapsed_Image_0.jpg-1116cb25f46710c381ca677758f08cb1.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "5dc7405667bfcea011aef78245e6ea68"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/props/prop_fort_wall_collapsed_Image_0.jpg"
-dest_files=["res://.godot/imported/prop_fort_wall_collapsed_Image_0.jpg-1116cb25f46710c381ca677758f08cb1.ctex"]
+dest_files=["res://.godot/imported/prop_fort_wall_collapsed_Image_0.jpg-1116cb25f46710c381ca677758f08cb1.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cso0j0x3d3nf7"
-path="res://.godot/imported/veh_conestoga_wreck_hoops_Image_0.jpg-9b1c788b3ca317574deeedbdd2c49a5c.ctex"
+path.s3tc="res://.godot/imported/veh_conestoga_wreck_hoops_Image_0.jpg-9b1c788b3ca317574deeedbdd2c49a5c.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "da84aaf70e991a65d6e68c2d4c7a6e70"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/props/veh_conestoga_wreck_hoops_Image_0.jpg"
-dest_files=["res://.godot/imported/veh_conestoga_wreck_hoops_Image_0.jpg-9b1c788b3ca317574deeedbdd2c49a5c.ctex"]
+dest_files=["res://.godot/imported/veh_conestoga_wreck_hoops_Image_0.jpg-9b1c788b3ca317574deeedbdd2c49a5c.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

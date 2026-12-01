@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://byt5a4tlrj2fn"
-path="res://.godot/imported/trades_4_Material_0_baseColor.jpg-77ef974c8abc15ed57b60bfffd8b3cf4.ctex"
+path.s3tc="res://.godot/imported/trades_4_Material_0_baseColor.jpg-77ef974c8abc15ed57b60bfffd8b3cf4.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "1f09b6fdb687fd71e9e3c1ba16fe1742"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/folk/trades_4_Material_0_baseColor.jpg"
-dest_files=["res://.godot/imported/trades_4_Material_0_baseColor.jpg-77ef974c8abc15ed57b60bfffd8b3cf4.ctex"]
+dest_files=["res://.godot/imported/trades_4_Material_0_baseColor.jpg-77ef974c8abc15ed57b60bfffd8b3cf4.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

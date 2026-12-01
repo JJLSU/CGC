@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bmy2op5sy14t7"
-path="res://.godot/imported/folk_tinker_Material_0_baseColor.jpg-abd3c98a2d4e4e8e940090373df79b6a.ctex"
+path.s3tc="res://.godot/imported/folk_tinker_Material_0_baseColor.jpg-abd3c98a2d4e4e8e940090373df79b6a.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "1e906599509a88a7abc1d5be951cbcad"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/folk/folk_tinker_Material_0_baseColor.jpg"
-dest_files=["res://.godot/imported/folk_tinker_Material_0_baseColor.jpg-abd3c98a2d4e4e8e940090373df79b6a.ctex"]
+dest_files=["res://.godot/imported/folk_tinker_Material_0_baseColor.jpg-abd3c98a2d4e4e8e940090373df79b6a.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://plkqij8k2e4q"
-path="res://.godot/imported/prop_fort_gate_Image_0.jpg-0703e352e16d4c4c52d7e0c35d8eeff0.ctex"
+path.s3tc="res://.godot/imported/prop_fort_gate_Image_0.jpg-0703e352e16d4c4c52d7e0c35d8eeff0.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "2a1f549761c8dc3baa0993508b5da62e"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/props/prop_fort_gate_Image_0.jpg"
-dest_files=["res://.godot/imported/prop_fort_gate_Image_0.jpg-0703e352e16d4c4c52d7e0c35d8eeff0.ctex"]
+dest_files=["res://.godot/imported/prop_fort_gate_Image_0.jpg-0703e352e16d4c4c52d7e0c35d8eeff0.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

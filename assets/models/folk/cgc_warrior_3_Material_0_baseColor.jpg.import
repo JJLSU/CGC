@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b3avapr62wohp"
-path="res://.godot/imported/cgc_warrior_3_Material_0_baseColor.jpg-49aae3b20d58a82f54b6e0e4d34aa3ca.ctex"
+path.s3tc="res://.godot/imported/cgc_warrior_3_Material_0_baseColor.jpg-49aae3b20d58a82f54b6e0e4d34aa3ca.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "9f6d31eb73baa18d957c539b3cf2e312"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/folk/cgc_warrior_3_Material_0_baseColor.jpg"
-dest_files=["res://.godot/imported/cgc_warrior_3_Material_0_baseColor.jpg-49aae3b20d58a82f54b6e0e4d34aa3ca.ctex"]
+dest_files=["res://.godot/imported/cgc_warrior_3_Material_0_baseColor.jpg-49aae3b20d58a82f54b6e0e4d34aa3ca.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

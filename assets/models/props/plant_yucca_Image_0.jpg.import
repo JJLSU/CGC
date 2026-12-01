@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b2mmwlfts8p5m"
-path="res://.godot/imported/plant_yucca_Image_0.jpg-64af5dd56211ede4bc51cd5a5b261cf1.ctex"
+path.s3tc="res://.godot/imported/plant_yucca_Image_0.jpg-64af5dd56211ede4bc51cd5a5b261cf1.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "4a96145a0f8cc84a96bddc9e73dfb527"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/props/plant_yucca_Image_0.jpg"
-dest_files=["res://.godot/imported/plant_yucca_Image_0.jpg-64af5dd56211ede4bc51cd5a5b261cf1.ctex"]
+dest_files=["res://.godot/imported/plant_yucca_Image_0.jpg-64af5dd56211ede4bc51cd5a5b261cf1.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

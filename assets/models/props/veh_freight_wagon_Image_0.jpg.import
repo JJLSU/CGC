@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cxl6ca7xwc400"
-path="res://.godot/imported/veh_freight_wagon_Image_0.jpg-c820506d7a73ef3d78dff15b8f8c65d6.ctex"
+path.s3tc="res://.godot/imported/veh_freight_wagon_Image_0.jpg-c820506d7a73ef3d78dff15b8f8c65d6.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "7a58016a7b3fca20eabbcc7c060f85fc"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/props/veh_freight_wagon_Image_0.jpg"
-dest_files=["res://.godot/imported/veh_freight_wagon_Image_0.jpg-c820506d7a73ef3d78dff15b8f8c65d6.ctex"]
+dest_files=["res://.godot/imported/veh_freight_wagon_Image_0.jpg-c820506d7a73ef3d78dff15b8f8c65d6.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

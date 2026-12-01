@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bj1rx07l1w1t2"
-path="res://.godot/imported/cgc_woman_cn_thin_Material_0_baseColor.jpg-1a66b89009f85528d83f713da4b9fe54.ctex"
+path.s3tc="res://.godot/imported/cgc_woman_cn_thin_Material_0_baseColor.jpg-1a66b89009f85528d83f713da4b9fe54.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "ace54009e8e9d7ce796909e36049caf0"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/folk/cgc_woman_cn_thin_Material_0_baseColor.jpg"
-dest_files=["res://.godot/imported/cgc_woman_cn_thin_Material_0_baseColor.jpg-1a66b89009f85528d83f713da4b9fe54.ctex"]
+dest_files=["res://.godot/imported/cgc_woman_cn_thin_Material_0_baseColor.jpg-1a66b89009f85528d83f713da4b9fe54.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

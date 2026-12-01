@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://drr0yc3epmdnc"
-path="res://.godot/imported/prop_woodpile_Image_0.jpg-566abf8f6254634e348fc616ed1a4802.ctex"
+path.s3tc="res://.godot/imported/prop_woodpile_Image_0.jpg-566abf8f6254634e348fc616ed1a4802.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "9ee62e72969341ea65e4f8bdc503083d"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/props/prop_woodpile_Image_0.jpg"
-dest_files=["res://.godot/imported/prop_woodpile_Image_0.jpg-566abf8f6254634e348fc616ed1a4802.ctex"]
+dest_files=["res://.godot/imported/prop_woodpile_Image_0.jpg-566abf8f6254634e348fc616ed1a4802.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

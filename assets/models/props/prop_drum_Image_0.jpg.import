@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cvt0urbbjmujb"
-path="res://.godot/imported/prop_drum_Image_0.jpg-db8136218882a9821ed7c2137c3d1e95.ctex"
+path.s3tc="res://.godot/imported/prop_drum_Image_0.jpg-db8136218882a9821ed7c2137c3d1e95.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "66b590d47aab9b867f68e52349a9398b"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/props/prop_drum_Image_0.jpg"
-dest_files=["res://.godot/imported/prop_drum_Image_0.jpg-db8136218882a9821ed7c2137c3d1e95.ctex"]
+dest_files=["res://.godot/imported/prop_drum_Image_0.jpg-db8136218882a9821ed7c2137c3d1e95.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

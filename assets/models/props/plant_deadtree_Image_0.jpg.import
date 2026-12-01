@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c6fh1og360omu"
-path="res://.godot/imported/plant_deadtree_Image_0.jpg-ad2fa461d137515000c59e1350fc8ca0.ctex"
+path.s3tc="res://.godot/imported/plant_deadtree_Image_0.jpg-ad2fa461d137515000c59e1350fc8ca0.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "e6b40723fafe7d3db41f87efb7ac52f7"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/props/plant_deadtree_Image_0.jpg"
-dest_files=["res://.godot/imported/plant_deadtree_Image_0.jpg-ad2fa461d137515000c59e1350fc8ca0.ctex"]
+dest_files=["res://.godot/imported/plant_deadtree_Image_0.jpg-ad2fa461d137515000c59e1350fc8ca0.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

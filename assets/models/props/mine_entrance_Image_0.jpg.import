@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bgy1yt01b62nv"
-path="res://.godot/imported/mine_entrance_Image_0.jpg-0fd0dcd137ea009deeba38816d29971e.ctex"
+path.s3tc="res://.godot/imported/mine_entrance_Image_0.jpg-0fd0dcd137ea009deeba38816d29971e.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "65cbb2e52031c0cff22303b3dd61f779"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/props/mine_entrance_Image_0.jpg"
-dest_files=["res://.godot/imported/mine_entrance_Image_0.jpg-0fd0dcd137ea009deeba38816d29971e.ctex"]
+dest_files=["res://.godot/imported/mine_entrance_Image_0.jpg-0fd0dcd137ea009deeba38816d29971e.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

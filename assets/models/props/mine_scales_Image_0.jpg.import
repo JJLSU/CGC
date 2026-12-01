@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dhdr52g573q48"
-path="res://.godot/imported/mine_scales_Image_0.jpg-7eca210e7bf1749279da9dd9ec71fe5b.ctex"
+path.s3tc="res://.godot/imported/mine_scales_Image_0.jpg-7eca210e7bf1749279da9dd9ec71fe5b.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "a006d47fe0fe5be598a11c4ea757a266"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/props/mine_scales_Image_0.jpg"
-dest_files=["res://.godot/imported/mine_scales_Image_0.jpg-7eca210e7bf1749279da9dd9ec71fe5b.ctex"]
+dest_files=["res://.godot/imported/mine_scales_Image_0.jpg-7eca210e7bf1749279da9dd9ec71fe5b.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

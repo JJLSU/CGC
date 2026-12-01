@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://6nbj4a4gcbnm"
-path="res://.godot/imported/bldg_opera_restored_Image_0.jpg-cd9c59863adf736dbbe769b8c47048e4.ctex"
+path.s3tc="res://.godot/imported/bldg_opera_restored_Image_0.jpg-cd9c59863adf736dbbe769b8c47048e4.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "166cfb15744f48b4bf98c77cf88eba22"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/props/bldg_opera_restored_Image_0.jpg"
-dest_files=["res://.godot/imported/bldg_opera_restored_Image_0.jpg-cd9c59863adf736dbbe769b8c47048e4.ctex"]
+dest_files=["res://.godot/imported/bldg_opera_restored_Image_0.jpg-cd9c59863adf736dbbe769b8c47048e4.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

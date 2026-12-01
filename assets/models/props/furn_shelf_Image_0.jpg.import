@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cs18bpdmgf5rl"
-path="res://.godot/imported/furn_shelf_Image_0.jpg-7f5a0b9f51b855c7a17a5bd466ab65e7.ctex"
+path.s3tc="res://.godot/imported/furn_shelf_Image_0.jpg-7f5a0b9f51b855c7a17a5bd466ab65e7.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "aad592ace0ea7cd88f478752d7a78181"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/props/furn_shelf_Image_0.jpg"
-dest_files=["res://.godot/imported/furn_shelf_Image_0.jpg-7f5a0b9f51b855c7a17a5bd466ab65e7.ctex"]
+dest_files=["res://.godot/imported/furn_shelf_Image_0.jpg-7f5a0b9f51b855c7a17a5bd466ab65e7.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0

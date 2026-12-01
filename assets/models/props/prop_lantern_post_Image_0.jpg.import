@@ -3,9 +3,10 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cpi5pwdtc2ml2"
-path="res://.godot/imported/prop_lantern_post_Image_0.jpg-ce17d37b93ff53d9240aee3f9a5e8c65.ctex"
+path.s3tc="res://.godot/imported/prop_lantern_post_Image_0.jpg-ce17d37b93ff53d9240aee3f9a5e8c65.s3tc.ctex"
 metadata={
-"vram_texture": false
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
 }
 generator_parameters={
 "md5": "b2ae6a9f6143601713eea7977470a18b"
@@ -14,11 +15,11 @@ generator_parameters={
 [deps]
 
 source_file="res://assets/models/props/prop_lantern_post_Image_0.jpg"
-dest_files=["res://.godot/imported/prop_lantern_post_Image_0.jpg-ce17d37b93ff53d9240aee3f9a5e8c65.ctex"]
+dest_files=["res://.godot/imported/prop_lantern_post_Image_0.jpg-ce17d37b93ff53d9240aee3f9a5e8c65.s3tc.ctex"]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/high_quality=false
 compress/lossy_quality=0.7
 compress/uastc_level=0
